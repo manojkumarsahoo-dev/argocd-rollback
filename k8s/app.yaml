@@ -16,7 +16,7 @@ spec:
       containers:
         - name: web
           image: hashicorp/http-echo:1.0
-          args: ["-text=VERSION 1"]
+          args: ["-text=VERSION 2"]
           ports:
             - containerPort: 5678
           readinessProbe:
